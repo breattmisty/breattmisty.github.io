@@ -1,0 +1,864 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>毁童话小红帽大灰狼树精猎人_暗黑改编童话解析_原创叙事宇宙</title>
+<meta name="description" content="毁童话小红帽大灰狼树精猎人，暗黑改编原创叙事宇宙：角色设定、章节剧情、意象解读与读者互动，探索被改写的森林传说。">
+<meta name="keywords" content="毁童话,小红帽,大灰狼,树精,猎人,暗黑童话,原创叙事">
+<meta name="author" content="毁童话叙事工坊">
+<meta property="og:title" content="毁童话小红帽大灰狼树精猎人｜暗黑改编童话解析">
+<meta property="og:description" content="被改写的森林传说：小红帽、大灰狼、树精与猎人的四重叙事，角色设定、剧情脉络与意象解读。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#7a2e4a;
+  --brand-2:#b5455f;
+  --brand-soft:#f3e3e8;
+  --ink:#241f24;
+  --ink-2:#4a434c;
+  --paper:#fbf7f9;
+  --line:#e2d5da;
+  --accent:#2f6b5e;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(60,20,40,.10);
+  --maxw:1120px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:clamp(15px,.55vw + 13.6px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{text-decoration:underline}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.wrap{width:min(92%,var(--maxw));margin-inline:auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(251,247,249,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.12rem;color:var(--brand);letter-spacing:.02em}
+.logo-mark{width:30px;height:30px;border-radius:9px;background:linear-gradient(140deg,var(--brand),var(--brand-2));display:grid;place-items:center;color:#fff;font-size:.85rem;flex:0 0 auto}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  padding:.4rem .7rem;color:var(--ink-2);
+}
+.main-nav ul{display:flex;gap:.25rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.main-nav a{
+  display:block;padding:.45rem .7rem;border-radius:9px;color:var(--ink-2);font-size:.94rem;
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--brand-soft);color:var(--brand);text-decoration:none}
+.main-nav a[aria-current="true"]{background:var(--brand);color:#fff}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 82% 8%,rgba(181,69,95,.35),transparent 60%),
+    radial-gradient(700px 380px at 8% 92%,rgba(47,107,94,.30),transparent 62%),
+    linear-gradient(160deg,#2a1a21,#3d1f2c 55%,#1d2a27);
+  color:#f7eef1;
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;
+  padding:clamp(2.6rem,6vw,4.4rem) 0;
+}
+.hero h1{
+  font-size:clamp(1.7rem,3.4vw,2.7rem);line-height:1.28;margin:0 0 .8rem;letter-spacing:.01em;
+}
+.hero h1 span{color:#ffc9d6}
+.hero p.lead{margin:0 0 1.4rem;color:#e6d6dc;max-width:46ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-block;border:0;border-radius:11px;padding:.68rem 1.15rem;font-weight:700;font-size:.95rem;
+  transition:transform .18s,background .2s,color .2s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand-2),#d0697f);color:#fff}
+.btn-primary:hover{transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.35)}
+.btn-ghost:hover{background:rgba(255,255,255,.24);transform:translateY(-2px)}
+.hero-figure{border-radius:18px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.38);border:1px solid rgba(255,255,255,.16)}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.6rem;flex-wrap:wrap}
+.hero-stats div{font-size:.86rem;color:#dcc7cf}
+.hero-stats strong{display:block;font-size:1.32rem;color:#fff}
+
+/* sections */
+section{padding:clamp(2.4rem,5vw,3.8rem) 0}
+.section-head{max-width:64ch;margin-bottom:1.6rem}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--brand-2);font-weight:800;margin-bottom:.5rem;
+}
+h2{font-size:clamp(1.35rem,2.3vw,1.85rem);margin:0 0 .6rem;line-height:1.35}
+h3{font-size:1.08rem;margin:0 0 .45rem}
+.section-head p{margin:0;color:var(--ink-2)}
+
+/* cards */
+.grid{display:grid;gap:1.1rem}
+.g-3{grid-template-columns:repeat(3,1fr)}
+.g-2{grid-template-columns:repeat(2,1fr)}
+.g-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem;box-shadow:var(--shadow);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);border-color:#d7b7c2;box-shadow:0 18px 38px rgba(60,20,40,.14)}
+.card p{margin:.35rem 0 0;color:var(--ink-2);font-size:.94rem}
+.badge{
+  display:inline-block;font-size:.74rem;font-weight:700;padding:.14rem .52rem;border-radius:999px;
+  background:var(--brand-soft);color:var(--brand);margin-bottom:.5rem;
+}
+.badge.green{background:#e2efea;color:var(--accent)}
+.badge.gold{background:#f6ecd6;color:#8a6a1f}
+
+/* characters */
+.char{display:grid;grid-template-columns:96px 1fr;gap:1rem;align-items:start}
+.char img{width:96px;height:96px;border-radius:14px;object-fit:cover;border:1px solid var(--line)}
+.char-role{font-size:.85rem;color:var(--brand-2);font-weight:700}
+.meta-row{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.6rem;font-size:.82rem;color:var(--ink-2)}
+
+/* filter bar */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;justify-content:space-between;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:.85rem 1rem;margin-bottom:1.1rem;
+}
+.chips{display:flex;gap:.45rem;flex-wrap:wrap}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.34rem .8rem;font-size:.86rem;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{display:flex;gap:.5rem;align-items:center}
+.search-box input{
+  border:1px solid var(--line);border-radius:10px;padding:.45rem .75rem;font:inherit;font-size:.9rem;
+  background:#fdfbfc;color:var(--ink);min-width:14rem;
+}
+.search-box input:focus{border-color:var(--brand-2);background:#fff}
+.empty-note{color:var(--ink-2);font-size:.9rem;padding:.6rem 0}
+
+/* article list */
+.article-list{display:grid;gap:1.1rem;grid-template-columns:repeat(2,1fr)}
+.article{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s;
+}
+.article:hover{transform:translateY(-4px);box-shadow:0 18px 38px rgba(60,20,40,.14)}
+.article img{aspect-ratio:16/9;object-fit:cover}
+.article-body{padding:1.05rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.article-body p{font-size:.93rem;color:var(--ink-2);margin:0}
+.article-foot{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;margin-top:auto;padding-top:.7rem}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.28rem .68rem;
+  font-size:.82rem;color:var(--ink-2);display:inline-flex;align-items:center;gap:.32rem;
+  transition:all .18s;
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand)}
+.act.liked{background:#fde8ee;border-color:#e6a8bb;color:#c2334f}
+.act.saved{background:#e6f2ee;border-color:#a8d3c5;color:var(--accent)}
+
+/* timeline */
+.timeline{position:relative;margin:0;padding:0 0 0 1.4rem;list-style:none;border-left:2px solid var(--line)}
+.timeline li{position:relative;padding:0 0 1.5rem 1rem}
+.timeline li::before{
+  content:"";position:absolute;left:-1.83rem;top:.42rem;width:12px;height:12px;border-radius:50%;
+  background:var(--brand-2);box-shadow:0 0 0 3px var(--brand-soft);
+}
+.timeline h3{margin:0 0 .2rem}
+.timeline p{margin:0;color:var(--ink-2);font-size:.94rem}
+.tl-date{font-size:.8rem;font-weight:700;color:var(--brand-2)}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;
+  font-weight:700;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q::after{content:"+";font-size:1.2rem;color:var(--brand-2);transition:transform .2s}
+.faq-item.open .faq-q::after{content:"–";transform:rotate(180deg)}
+.faq-a{display:none;padding:0 1.1rem 1.05rem;color:var(--ink-2);font-size:.94rem}
+.faq-item.open .faq-a{display:block}
+
+/* newsletter / cta band */
+.band{
+  background:linear-gradient(135deg,#2f1f26,#3f2130 60%,#22312c);
+  color:#f6e9ee;border-radius:20px;padding:clamp(1.6rem,4vw,2.6rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+}
+.band h2{color:#fff}
+.band p{color:#dcc7cf;margin:0 0 .9rem}
+.copy-row{display:flex;gap:.6rem;flex-wrap:wrap}
+
+/* footer */
+.site-footer{background:#201820;color:#d8c9d0;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.6rem}
+.site-footer a{color:#e4c9d3}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.35rem;font-size:.9rem}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#a8959f;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,140%);
+  background:#2b2028;color:#fff;padding:.7rem 1.2rem;border-radius:11px;font-size:.9rem;
+  box-shadow:0 14px 34px rgba(0,0,0,.3);transition:transform .3s cubic-bezier(.2,.8,.2,1);z-index:80;
+  max-width:88vw;
+}
+.toast.show{transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;background:rgba(28,18,24,.62);display:none;place-items:center;z-index:90;padding:1rem;
+}
+.modal.show{display:grid}
+.modal-panel{
+  background:#fff;border-radius:16px;max-width:480px;width:100%;padding:1.4rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);max-height:86vh;overflow:auto;
+}
+.modal-panel h3{margin-bottom:.4rem}
+.modal-panel p{color:var(--ink-2);font-size:.94rem}
+.modal-close{border:0;background:var(--brand-soft);color:var(--brand);border-radius:9px;padding:.35rem .75rem;font-weight:700}
+.modal-foot{display:flex;justify-content:flex-end;margin-top:1rem}
+.back-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:44px;height:44px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand);font-size:1.1rem;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:70;
+}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{transform:translateY(-3px)}
+
+/* media queries */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .g-3{grid-template-columns:repeat(2,1fr)}
+  .g-4{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.6rem 4%;
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.1rem}
+  .main-nav a{padding:.6rem .7rem}
+  .g-2,.g-3,.g-4,.article-list{grid-template-columns:1fr}
+  .band{grid-template-columns:1fr}
+  .char{grid-template-columns:72px 1fr}
+  .char img{width:72px;height:72px}
+  .search-box input{min-width:0;width:100%}
+  .search-box{width:100%}
+  .toolbar{flex-direction:column;align-items:stretch}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1.1rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="logo">
+      <span class="logo-mark" aria-hidden="true">毁</span>
+      <span>毁童话</span>
+    </div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#story">故事总览</a></li>
+        <li><a href="#roles">角色设定</a></li>
+        <li><a href="#chapter">章节脉络</a></li>
+        <li><a href="#archive">主题档案</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">参与互动</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">原创暗黑童话叙事宇宙</span>
+        <h1>毁童话：<span>小红帽、大灰狼、树精与猎人</span>的四重森林</h1>
+        <p class="lead">当一个被反复讲述的童话被重新拆解，红色兜帽不再只是天真的标记，森林也不再只是背景。毁童话以小红帽、大灰狼、树精和猎人为四条并行叙事线，重写信任、伪装与救赎的边界。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#story">进入故事总览</a>
+          <a class="btn btn-ghost" href="#roles">查看角色设定</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>4</strong>核心角色线</div>
+          <div><strong>12</strong>章节脉络</div>
+          <div><strong>36</strong>意象词条</div>
+          <div><strong>2026</strong>持续更新中</div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1200&q=80" alt="雾气笼罩的深色森林，对应毁童话小红帽与大灰狼故事的林间场景" width="1200" height="900" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <!-- STORY -->
+  <section id="story">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">故事总览</span>
+        <h2>毁童话核心叙事：一条小径上的四种真相</h2>
+        <p>毁童话并不把小红帽当作等待被拯救的孩子，也不把大灰狼简化成单一的恶。树精是森林的记忆承载体，猎人则是规则的执行者与质疑者。四条线索交叉后，童话变成了一场关于辨认、选择与代价的长篇实验。</p>
+      </div>
+      <div class="grid g-3">
+        <article class="card">
+          <span class="badge">第一重真相</span>
+          <h3>小红帽的红色兜帽</h3>
+          <p>在毁童话的设定中，红兜帽由母亲亲手缝制，针脚里藏着辨认方向的细线。小红帽穿过林间时，兜帽的颜色既像告警，也像一种主动的暴露——她希望被看见，也希望被相信。</p>
+        </article>
+        <article class="card">
+          <span class="badge gold">第二重真相</span>
+          <h3>大灰狼的模仿术</h3>
+          <p>大灰狼并不依靠蛮力，它擅长模仿语气、复述记忆、借用亲近者的措辞。毁童话里的它更像一面镜子，逐层测试小红帽究竟相信了什么，又愿意为哪一句话停下脚步。</p>
+        </article>
+        <article class="card">
+          <span class="badge green">第三重真相</span>
+          <h3>树精的低语与守望</h3>
+          <p>树精是森林年轮的化身，它记得每一次迷路与每一次折返。它无法直接干预，只能通过枝条的倾斜、树瘤的纹路和落叶的方向，给旅人留下最低限度的提示。</p>
+        </article>
+        <article class="card">
+          <span class="badge">第四重真相</span>
+          <h3>猎人的边界</h3>
+          <p>猎人以一张弓和一套狩猎守则穿梭林间。他遵守规则，也时常怀疑规则。毁童话中的猎人不是英雄，而是那个必须在动手与停手之间做出判断的人。</p>
+        </article>
+        <article class="card">
+          <span class="badge gold">交叉节点</span>
+          <h3>岔路口的照面</h3>
+          <p>小红帽、大灰狼、树精与猎人的行动轨迹在岔路口叠合：兜帽的红色、灰毛的轮廓、树皮上的刻痕与弓弦的微响，构成毁童话最具辨识度的场景。</p>
+        </article>
+        <article class="card">
+          <span class="badge green">叙事方法</span>
+          <h3>复调而非反转</h3>
+          <p>毁童话不追求一次性的猎奇反转，而是让四类角色轮流讲述同一件事。同一段林间相遇，在四个视角里呈现四种动机，读者在互文之中自行拼合真相。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ROLES -->
+  <section id="roles" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">角色设定</span>
+        <h2>毁童话角色设定：小红帽、大灰狼、树精、猎人</h2>
+        <p>四个角色共同构成毁童话的叙事骨架。每个角色都有明确的动机、能力边界与自身局限，他们的冲突来自立场差异，而非单纯的正邪对立。</p>
+      </div>
+      <div class="grid g-2">
+        <article class="card char">
+          <img src="https://images.unsplash.com/photo-1520975916090-3105956dac38?auto=format&fit=crop&w=400&q=80" alt="红色兜帽披肩的少女形象，对应毁童话中的小红帽角色" width="400" height="400" loading="lazy">
+          <div>
+            <p class="char-role">小红帽 / Red Hood</p>
+            <h3>把被讲述的命运重新拿回手里</h3>
+            <p>她熟悉林间每一条近路，也清楚哪一段路常有脚步声跟随。她的勇敢来自反复辨认，而非无知。当大灰狼用亲人的口吻说话时，她必须判断话语与记忆之间的缝隙。</p>
+            <div class="meta-row"><span>动机：核实真相</span><span>能力：路感与记忆</span><span>局限：过度信任语言</span></div>
+          </div>
+        </article>
+        <article class="card char">
+          <img src="https://images.unsplash.com/photo-1517849845537-4d257902454a?auto=format&fit=crop&w=400&q=80" alt="暗部中的狼形剪影，对应毁童话里擅长模仿的大灰狼" width="400" height="400" loading="lazy">
+          <div>
+            <p class="char-role">大灰狼 / The Grey Wolf</p>
+            <h3>以模仿为武器的森林原住民</h3>
+            <p>它被驱逐出林场边缘，却在漫长折返中学会了人类的语言节奏。它模仿问候、模仿歉意，也模仿关切的停顿。它真正的目的，是让森林重新承认它的存在。</p>
+            <div class="meta-row"><span>动机：夺回栖身之地</span><span>能力：语音模仿</span><span>局限：无法掩盖气味</span></div>
+          </div>
+        </article>
+        <article class="card char">
+          <img src="https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=400&q=80" alt="古老树干与盘绕树根的特写，对应毁童话中的树精意象" width="400" height="400" loading="lazy">
+          <div>
+            <p class="char-role">树精 / Tree Spirit</p>
+            <h3>森林记忆的守门者</h3>
+            <p>它由百年树轮的纹理构成，行动缓慢，言语断续。它能改变的只有极少的东西：一根枝条的角度，一片叶子的朝向。但正是这些微小的偏移，构成了毁童话世界里最可靠的提示系统。</p>
+            <div class="meta-row"><span>动机：维持森林秩序</span><span>能力：痕迹留白</span><span>局限：不能离开根须</span></div>
+          </div>
+        </article>
+        <article class="card char">
+          <img src="https://images.unsplash.com/photo-1508932328060-9a0f5c4b4f96?auto=format&fit=crop&w=400&q=80" alt="林间背着弓的猎人行进剪影，对应毁童话中的猎人角色" width="400" height="400" loading="lazy">
+          <div>
+            <p class="char-role">猎人 / The Hunter</p>
+            <h3>在规则与判断之间摇摆的守夜人</h3>
+            <p>他熟悉林场边界、季节更替与所有动物的习性。他的职责是维持秩序，但在毁童话中，秩序与伤害的界线经常重合。他的每一次拔箭，都在为角色关系重新定界。</p>
+            <div class="meta-row"><span>动机：维持平衡</span><span>能力：追踪与守夜</span><span>局限：受制于旧规</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CHAPTER -->
+  <section id="chapter">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">章节脉络</span>
+        <h2>毁童话章节脉络：从林场禁令到林间真相</h2>
+        <p>以下时间线整理了毁童话已经公布的公开章节节点，帮助新读者快速建立整体印象，也便于老读者回顾四条角色线的交汇顺序。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <span class="tl-date">2026年1月｜序幕</span>
+          <h3>林场的禁令</h3>
+          <p>森林边缘立起新的界线，小红帽第一次单独进入林间。树精在树干上留下第一道刻痕，猎人在边界处记下时间。</p>
+        </li>
+        <li>
+          <span class="tl-date">2026年3月｜第一幕</span>
+          <h3>岔路口的问候</h3>
+          <p>大灰狼第一次用陌生的声音向小红帽问候。它复述了母亲说过的话，语气精准得令人迟疑。小红帽在岔路口停留了很久。</p>
+        </li>
+        <li>
+          <span class="tl-date">2026年5月｜第二幕</span>
+          <h3>树根的提示</h3>
+          <p>树精将一根低垂的枝条转向小径一侧。小红帽注意到落叶的走向与以往相反，第一次主动改变了路线。</p>
+        </li>
+        <li>
+          <span class="tl-date">2026年7月｜第三幕</span>
+          <h3>猎人的迟疑</h3>
+          <p>猎人在林间发现异常脚印，却因守则限制无法确认目标。他开始查阅旧年度的追踪记录，试图找到规则的漏洞。</p>
+        </li>
+        <li>
+          <span class="tl-date">2026年9月｜第四幕</span>
+          <h3>声线的重合</h3>
+          <p>大灰狼的语言能力达到高点，几乎可以无缝衔接亲人的语气。小红帽在关键时刻选择要求它讲述只属于两人的旧事。</p>
+        </li>
+        <li>
+          <span class="tl-date">2026年11月｜第五幕</span>
+          <h3>四种视角的合拢</h3>
+          <p>同一段林间相遇被四个视角分别记录。树精的刻痕、猎人的弓弦、大灰狼的呼吸与小红帽的脚步，终于在同一个位置重叠。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ARCHIVE with filter/search -->
+  <section id="archive" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">主题档案</span>
+        <h2>毁童话主题档案：可筛选的意象与设定条目</h2>
+        <p>通过标签筛选或关键词检索，快速定位你关心的条目。所有条目围绕小红帽、大灰狼、树精与猎人四条角色线展开，覆盖道具、场景、规则与象征四类主题。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="chips" role="group" aria-label="主题标签筛选">
+          <button class="chip" data-tag="全部" aria-pressed="true">全部</button>
+          <button class="chip" data-tag="小红帽" aria-pressed="false">小红帽</button>
+          <button class="chip" data-tag="大灰狼" aria-pressed="false">大灰狼</button>
+          <button class="chip" data-tag="树精" aria-pressed="false">树精</button>
+          <button class="chip" data-tag="猎人" aria-pressed="false">猎人</button>
+        </div>
+        <div class="search-box">
+          <label for="searchInput" class="visually-hidden" style="position:absolute;left:-9999px">检索主题档案</label>
+          <input type="search" id="searchInput" placeholder="搜索道具、场景或象征，如“兜帽”">
+        </div>
+      </div>
+
+      <div class="article-list" id="articleList">
+        <article class="article" data-tag="小红帽">
+          <img src="https://images.unsplash.com/photo-1520975954732-35dd22299614?auto=format&fit=crop&w=800&q=80" alt="红色织物缝制的兜帽特写，对应毁童话中小红帽的关键道具" width="800" height="450" loading="lazy">
+          <div class="article-body">
+            <span class="badge">道具</span>
+            <h3>红兜帽：缝线里的导航</h3>
+            <p>内衬的细线在光下会显出不同走向，它既记录母亲的手艺，也是小红帽确认自己仍走在正确路径上的凭据。</p>
+            <div class="article-foot">
+              <button class="act" data-like>♡ 点赞 <span>0</span></button>
+              <button class="act" data-save>☆ 收藏</button>
+              <button class="act" data-copy>复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-tag="大灰狼">
+          <img src="https://images.unsplash.com/photo-1547234935-80c7145ec969?auto=format&fit=crop&w=800&q=80" alt="森林边缘背光的兽形轮廓，对应毁童话中的大灰狼" width="800" height="450" loading="lazy">
+          <div class="article-body">
+            <span class="badge gold">场景</span>
+            <h3>兽迹：气味与语言的错位</h3>
+            <p>大灰狼能够复述语调，却难以掩盖行进留下的气味与压痕。这种错位构成了毁童话里最重要的辨认依据。</p>
+            <div class="article-foot">
+              <button class="act" data-like>♡ 点赞 <span>0</span></button>
+              <button class="act" data-save>☆ 收藏</button>
+              <button class="act" data-copy>复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-tag="树精">
+          <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=800&q=80" alt="洒下光线的密林树干，对应毁童话中树精守望的林间区域" width="800" height="450" loading="lazy">
+          <div class="article-body">
+            <span class="badge green">象征</span>
+            <h3>年轮：不被说出的记忆</h3>
+            <p>树精不直接开口，它把每一次经过都留在树轮的疏密里。读者可以在年轮的间距中读出角色的来去频率。</p>
+            <div class="article-foot">
+              <button class="act" data-like>♡ 点赞 <span>0</span></button>
+              <button class="act" data-save>☆ 收藏</button>
+              <button class="act" data-copy>复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-tag="猎人">
+          <img src="https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?auto=format&fit=crop&w=800&q=80" alt="林间空地与远处的守夜形状，对应毁童话中猎人的活动区域" width="800" height="450" loading="lazy">
+          <div class="article-body">
+            <span class="badge">规则</span>
+            <h3>狩猎守则：边界与例外</h3>
+            <p>旧守则规定了可行动的范围，却没有说明模糊地带如何处理。猎人在毁童话中的犹豫，正是规则失效的瞬间。</p>
+            <div class="article-foot">
+              <button class="act" data-like>♡ 点赞 <span>0</span></button>
+              <button class="act" data-save>☆ 收藏</button>
+              <button class="act" data-copy>复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-tag="猎人大灰狼">
+          <img src="https://images.unsplash.com/photo-1425913397330-cf8af2ff40a1?auto=format&fit=crop&w=800&q=80" alt="暮色中的林间路径，对应猎人与大灰狼相遇的关键场景" width="800" height="450" loading="lazy">
+          <div class="article-body">
+            <span class="badge gold">场景</span>
+            <h3>暮色相遇：弓弦与呼吸</h3>
+            <p>夕光使追踪变得困难，猎人与大灰狼在林中错身。声音、气味与树影同时失效，判断只能依靠直觉。</p>
+            <div class="article-foot">
+              <button class="act" data-like>♡ 点赞 <span>0</span></button>
+              <button class="act" data-save>☆ 收藏</button>
+              <button class="act" data-copy>复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-tag="小红帽树精">
+          <img src="https://images.unsplash.com/photo-1518495973542-4542c06a5843?auto=format&fit=crop&w=800&q=80" alt="阳光穿过树冠照亮小径，对应小红帽与树精互动的林间细节" width="800" height="450" loading="lazy">
+          <div class="article-body">
+            <span class="badge green">象征</span>
+            <h3>光斑：无声的指引</h3>
+            <p>树精把枝条移开的角度，会在特定时刻让小径出现一条光带。小红帽学会在光里辨认方向，而不是只看脚下。</p>
+            <div class="article-foot">
+              <button class="act" data-like>♡ 点赞 <span>0</span></button>
+              <button class="act" data-save>☆ 收藏</button>
+              <button class="act" data-copy>复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote" hidden>没有找到匹配的条目，请更换关键词或切换标签。</p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问答</span>
+        <h2>关于毁童话的常见问答</h2>
+        <p>以下问题来自读者在阅读毁童话过程中的高频提问，涵盖阅读顺序、角色关系、更新节奏与参与方式。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">第一次接触毁童话，应该从哪一章开始？</button>
+          <div class="faq-a">建议从「故事总览」与「角色设定」入手，先建立四个角色的立场差异，再按「章节脉络」的顺序阅读。这样能更清楚地理解大灰狼的模仿、树精的留白与猎人的迟疑分别承担了什么叙事功能。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">毁童话里的树精为什么不能直接阻止危险？</button>
+          <div class="faq-a">树精的行动受限于根须范围与年轮质地，它只能用极低强度的方式改变环境，例如枝条朝向与落叶方向。这种限制让提示变得稀缺，也让小红帽必须在有限线索中做出自己的判断。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">大灰狼在毁童话中是纯粹的反派吗？</button>
+          <div class="faq-a">不是。大灰狼的动机中包含被驱逐后失去栖身之地的经历，它的行为带有明确的情绪逻辑。毁童话更关注它所使用的手段，以及这些手段对其他角色判断力造成的干扰。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">猎人的判断依据会不会随着剧情变化？</button>
+          <div class="faq-a">会。猎人在前期严格依循旧守则，在后期逐渐发现规则在模糊地带的失效。他的判断变化是毁童话中最重要的一条成长线，也直接影响他与小红帽、大灰狼之间的关系走向。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">毁童话的更新节奏是怎样的？</button>
+          <div class="faq-a">目前按季度推进主线章节，期间不定期补充角色设定与意象条目。2026年的章节节点已在「章节脉络」中列出，后续如有调整会同步更新本页。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="join">
+    <div class="wrap">
+      <div class="band">
+        <div>
+          <span class="eyebrow" style="color:#ffc9d6">参与互动</span>
+          <h2>把毁童话的下一个疑问交给我们</h2>
+          <p>你可以把对小红帽、大灰狼、树精与猎人的提问、解读或补充设定发来。我们会挑选有代表性的问题，在后续的设定更新与问答栏目中回应。</p>
+          <div class="copy-row">
+            <button class="btn btn-primary" id="openModal">提交你的问题</button>
+            <button class="btn btn-ghost" class="copy" data-copy-link>复制本页链接</button>
+          </div>
+        </div>
+        <div>
+          <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=800&q=80" alt="林间小径通向远处的光线，对应毁童话叙事宇宙的开阔视野" width="800" height="600" loading="lazy" style="border-radius:14px;box-shadow:0 18px 44px rgba(0,0,0,.35)">
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>毁童话</h3>
+        <p style="font-size:.92rem;color:#c3b0ba;margin:0">一个围绕小红帽、大灰狼、树精与猎人展开的原创暗黑童话叙事宇宙，持续探索被改写的森林传说。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#story">故事总览</a></li>
+          <li><a href="#roles">角色设定</a></li>
+          <li><a href="#chapter">章节脉络</a></li>
+          <li><a href="#archive">主题档案</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>相关内容</h3>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#join">参与互动</a></li>
+          <li><a href="#hero">返回顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 毁童话叙事工坊 · 原创内容</span>
+      <span>更新日期：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-panel">
+    <h3 id="modalTitle">提交你的问题</h3>
+    <p>写下你想了解的内容：关于小红帽的红色兜帽、大灰狼的模仿能力、树精的提示方式，或是猎人的守则边界。我们会挑选有代表性的问题在后续更新中回应。</p>
+    <label for="qtext" style="font-size:.86rem;color:var(--ink-2)">你的问题</label>
+    <textarea id="qtext" rows="4" style="width:100%;margin-top:.4rem;padding:.6rem .7rem;border:1px solid var(--line);border-radius:10px;font:inherit;resize:vertical"></textarea>
+    <div class="modal-foot">
+      <button class="modal-close" id="closeModal">关闭</button>
+    </div>
+  </div>
+</div>
+
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "毁童话",
+  "alternateName": "毁童话小红帽大灰狼树精猎人",
+  "url": "https://example.com/huianhua/",
+  "inLanguage": "zh-CN",
+  "description": "毁童话是围绕小红帽、大灰狼、树精与猎人展开的原创暗黑童话叙事宇宙，包含角色设定、章节脉络与意象解读。",
+  "dateModified": "2026-12-03",
+  "publisher": {
+    "@type": "Organization",
+    "name": "毁童话叙事工坊"
+  },
+  "about": [
+    {"@type": "Thing", "name": "毁童话"},
+    {"@type": "Thing", "name": "小红帽"},
+    {"@type": "Thing", "name": "大灰狼"},
+    {"@type": "Thing", "name": "树精"},
+    {"@type": "Thing", "name": "猎人"}
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- Mobile navigation ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---------- Active nav highlight ---------- */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.main-nav a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          navLinks.forEach(function(a){
+            a.setAttribute('aria-current', a.getAttribute('href') === '#' + entry.target.id ? 'true' : 'false');
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- Like / Save / Copy on archive cards ---------- */
+  document.getElementById('articleList').addEventListener('click', function(e){
+    var btn = e.target.closest('button.act');
+    if(!btn) return;
+
+    if(btn.hasAttribute('data-like')){
+      var span = btn.querySelector('span');
+      var n = parseInt(span.textContent, 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      span.textContent = liked ? n + 1 : Math.max(0, n - 1);
+      btn.innerHTML = (liked ? '♥ 已赞 ' : '♡ 点赞 ') + '<span>' + span.textContent + '</span>';
+      if(liked){ showToast('已为这条毁童话档案点赞'); }
+    }
+
+    if(btn.hasAttribute('data-save')){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已收藏到你的毁童话书签' : '已取消收藏');
+    }
+
+    if(btn.hasAttribute('data-copy')){
+      var url = location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('链接已复制到剪贴板');
+        }).catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+      } else {
+        showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+      }
+    }
+  });
+
+  /* ---------- Copy page link in CTA ---------- */
+  var copyLink = document.querySelector('[data-copy-link]');
+  if(copyLink){
+    copyLink.addEventListener('click', function(){
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(location.href).then(function(){
+          showToast('本页链接已复制，可分享给同好');
+        }).catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+      } else {
+        showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+      }
+    });
+  }
+
+  /* ---------- Tag filter + search ---------- */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput = document.getElementById('searchInput');
+  var articles = Array.prototype.slice.call(document.querySelectorAll('#articleList .article'));
+  var emptyNote = document.getElementById('emptyNote');
+  var activeTag = '全部';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    articles.forEach(function(art){
+      var tag = art.getAttribute('data-tag') || '';
+      var text = art.textContent.toLowerCase();
+      var tagOk = (activeTag === '全部') || tag.indexOf(activeTag) !== -1;
+      var kwOk = !kw || text.indexOf(kw) !== -1 || tag.toLowerCase().indexOf(kw) !== -1;
+      var show = tagOk && kwOk;
+      art.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyNote.hidden = visible !== 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* ---------- FAQ accordion ---------- */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* ---------- Modal ---------- */
+  var modal = document.getElementById('modal');
+  var openModalBtn = document.getElementById('openModal');
+  var closeModalBtn = document.getElementById('closeModal');
+  openModalBtn.addEventListener('click', function(){
+    modal.classList.add('show');
+    document.getElementById('qtext').focus();
+  });
+  closeModalBtn.addEventListener('click', function(){
+    modal.classList.remove('show');
+  });
+  modal.addEventListener('click', function(e){
+    if(e.target === modal){ modal.classList.remove('show'); }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('show')){
+      modal.classList.remove('show');
+    }
+  });
+
+  /* ---------- Back to top ---------- */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ backTop.classList.add('show'); }
+    else { backTop.classList.remove('show'); }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+</body>
+</html>
